@@ -3,7 +3,7 @@ import React from 'react'
 function Hero() {
   return (
     <section className="text-gray-600 body-font">
-       <div className="bg-[url(Bg-1.avif)] bg-center bg-no-repeat bg-cover bg-fixed h-[100vh]">
+      <div className="bg-[url('/Bg-1.avif')] bg-center bg-no-repeat bg-cover h-screen">
            <img className="lg:w-2/6 md:w-3/6 w-5/6 mb-10 object-cover object-center rounded " />
          <div className="text-center lg:w-2/3 w-full flex flex-col items-center content-center mx-auto pt-15">
            <h1 className="title-font sm:text-5xl text-3xl mb-4 font-medium text-white text-center">Aqsa Qadeer</h1>
